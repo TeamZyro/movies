@@ -56,7 +56,9 @@ SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/zyroReq')  # Support gr
 
 # FORCE_SUB 
 auth_req_channels = environ.get("AUTH_REQ_CHANNELS", "-1003578703459")# requst to join Channel for force sub (make sure bot is admin) only for bot ADMINS  
-auth_channels     = environ.get("AUTH_CHANNELS", "-100")# Channels for force sub (make sure bot is admin)
+
+auth_channels     = environ.get("AUTH_CHANNELS", "-1004404546740 -1004306364602")# Channels for force sub (make sure bot is admin)
+
 
 # ============================
 # Payment Configuration
