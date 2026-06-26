@@ -20,7 +20,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'zyro_search')   # Session name for the bot
 API_ID = int(environ.get('API_ID', '23255238')) # API ID from my.telegram.org
 API_HASH = environ.get('API_HASH', '009e3d8c1bdc89d5387cdd8fd182ec15')  # API Hash from my.telegram.org
-BOT_TOKEN = environ.get('BOT_TOKEN', "8772377926:AAEC6F6XwECFerLaOr-1o2k3E4MrZ8LC7XI")    # Bot token from @BotFather
+BOT_TOKEN = environ.get('BOT_TOKEN', "8772377926:AAGyrzFbLZACR5cson75vV9Xkkz3GlZf8ic")    # Bot token from @BotFather
 
 # ============================
 # Bot Settings Configuration
